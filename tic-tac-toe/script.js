@@ -69,7 +69,7 @@ const myEventListener = function (e) {
 
       crossWin.push(numberItem);
       if (checkWinner(crossWin)) {
-        console.log("Гравець 1 виграв!!!");
+        console.log("PLAYER 1 WON!!!");
         activePlayer.classList.add("hidden");
         winnerAlert.innerHTML = "PLAYER 1 WON!";
         stopGame();
